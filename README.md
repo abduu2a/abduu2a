@@ -21,7 +21,7 @@ DDU Planner (React, MySQL) – A smart university planner app
 
 📫 Let's Connect!
 📧 Email: abdulfetaj00@gmail.com
-💼 LinkedIn: [https://linkedin.com/in/Abdulfetahjemal]
+💼 LinkedIn: []
 🌍 Portfolio: [https://abdulfetahjportfolio.vercel.app/]
 
 <!---
